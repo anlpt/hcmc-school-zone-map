@@ -634,7 +634,11 @@ map?.on('load', () => {
   addLayers();
   wireMap();
   if (location.hash) { showCity(0); applyAddress(); }
-  else { render(); showCity(2600); }      // the one opening move: from flat map down into the 3D city
+  else {
+    if (innerWidth > 900) state.selected = 'report';      // the report panel starts open where there is room
+    render();
+    showCity(2600);                                       // the one opening move: from flat map down into the 3D city
+  }
 });
 
 </script>
