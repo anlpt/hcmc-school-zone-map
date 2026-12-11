@@ -14,5 +14,5 @@ Download `index.html` and open it in a browser. It needs an internet connection 
   candidates to verify, not as violation rates.
 - The AI viewed its labels a second time and removed the ones it judged wrong. The report panel
   lists the question asked for each behaviour and what that second look found.
-- Wrong-lane cases (RB-04) come from a lane rule on four cameras and are counted separately.
+- Wrong-lane cases (RB-04) come from a lane rule on seven cameras and are counted separately.
 - Pictures show people in public streets. Do not redistribute them without permission.
